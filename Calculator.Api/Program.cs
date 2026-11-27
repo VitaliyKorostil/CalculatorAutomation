@@ -1,3 +1,5 @@
+using Calculator.Api.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
@@ -7,6 +9,11 @@ var app = builder.Build();
 
 app.MapControllers();
 
-app.Run();
+await app.RunAsync();
 
-public partial class Program { }
+public partial class Program
+{
+    protected Program()
+    {
+    }
+}
